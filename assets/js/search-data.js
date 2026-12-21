@@ -131,6 +131,9 @@ ninja.data = [{
           section: "News",},{id: "news-excited-to-share-that-i-will-join-medra-as-a-member-of-technical-staff-in-january-2027",
           title: 'Excited to share that I will join Medra as a Member of Technical...',
           description: "",
+          section: "News",},{id: "news-accepted-into-lambda-s-research-grant-program-2-000-in-cloud-compute-credits",
+          title: 'Accepted into Lambda’s Research Grant Program ($2,000 in cloud compute credits).',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
