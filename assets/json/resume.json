@@ -231,49 +231,57 @@
   "projects": [
     {
       "name": "WignerFlow",
-      "description": "Autoregressive E(3)-equivariant transformer that generates MD trajectories without an integrator.",
       "highlights": [
         "eSCN-style SO(2) convolutions with Wigner-D alignment (l_max = 2), causal attention over time, and a flow-matching head that predicts the frame 50 fs ahead",
         "On Lennard-Jones argon (256 atoms), 4 of 5 training seeds run 10⁴-step rollouts without crashing; the best match OpenMM temperature, RDF, VACF and diffusion within v0 tolerances",
         "Rolls out at 25.8 ns/day on one A100"
       ],
-      "url": "https://github.com/yaniguan/WignerFlow"
+      "url": "https://github.com/yaniguan/WignerFlow",
+      "summary": "Autoregressive E(3)-equivariant transformer that generates MD trajectories without an integrator.",
+      "startDate": "2026-10-01",
+      "endDate": "now"
     },
     {
       "name": "YLM",
-      "description": "Irreps-to-text cross-attention: language tokens that read 3D vectors and tensors directly.",
       "highlights": [
         "Text tokens attend to l ≥ 1 irreps of SE(3)-equivariant atom features through Clebsch–Gordan products, so a force answer rotates with the molecule",
         "On TensorQA-v0 (84,757 questions on 20k QM9 molecules), reaches force cosine 0.96 vs. 0.11 when the question text is removed"
       ],
-      "url": "https://github.com/yaniguan/YLM"
+      "url": "https://github.com/yaniguan/YLM",
+      "summary": "Irreps-to-text cross-attention: language tokens that read 3D vectors and tensors directly.",
+      "startDate": "2026-10-01",
+      "endDate": "now"
     },
     {
       "name": "Ouroboros",
-      "description": "Rotation-aware optical chemical structure recognition with a C8 steerable CNN encoder.",
       "highlights": [
         "Keeps rotations but not reflections, so all 200 of 200 mirrored drawings are read as the enantiomer",
         "Compares standard, rotation-augmented and steerable encoders under one decoder; best result 54.0% exact match on 298 real images"
       ],
-      "url": "https://github.com/yaniguan/ouroboros-ocsr"
+      "url": "https://github.com/yaniguan/ouroboros-ocsr",
+      "summary": "Rotation-aware optical chemical structure recognition with a C8 steerable CNN encoder.",
+      "startDate": "2026-10-01",
+      "endDate": "now"
     },
     {
       "name": "ChatDFT",
-      "description": "LLM and HPC agent platform that turns natural-language requests into DFT calculations.",
       "highlights": [
         "Agent chain parses intent, proposes reaction hypotheses with RAG, builds structures, prepares VASP inputs, submits PBS/Slurm jobs and analyzes adsorption and free energies",
         "Bayesian optimization of DFT parameters needs 73% fewer evaluations than grid search"
       ],
-      "url": "https://github.com/yaniguan/ChatDFT"
+      "url": "https://github.com/yaniguan/ChatDFT",
+      "summary": "LLM and HPC agent platform that turns natural-language requests into DFT calculations.",
+      "startDate": "2023-09-01",
+      "endDate": "now"
     },
     {
       "name": "ChemVisionAgent",
-      "description": "ReAct agent for reasoning over spectra, XRD patterns, microscopy and molecule images.",
       "highlights": [
         "Calls composable vision skills and returns structured data with per-skill confidence and a low-confidence flag",
         "Includes a capability-audit benchmark and LoRA fine-tuning for Qwen-VL"
       ],
-      "url": "https://github.com/yaniguan/ChemVisionAgent"
+      "url": "https://github.com/yaniguan/ChemVisionAgent",
+      "summary": "ReAct agent for reasoning over spectra, XRD patterns, microscopy and molecule images."
     }
   ],
   "skills": [
