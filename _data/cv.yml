@@ -1,66 +1,63 @@
+# Legacy CV data. /cv/ is rendered from assets/json/resume.json (see jekyll_get_json
+# in _config.yml); this file is only used if that JSON is missing. Keep it in sync.
+
 - title: Education
   type: time_table
   contents:
     - title: Ph.D. in Chemical Engineering
       institution: University of California, Los Angeles (UCLA)
-      year: 2022 – Present
+      year: 2022 – 2026
       description:
-        - "Expected graduation: Jun 2027"
+        - "Dissertation: Coordination and Reactivity at Dynamic Electrochemical Interfaces"
         - "Advisor: Prof. Philippe Sautet"
+        - "Defended November 16, 2026; degree conferred December 2026"
+    - title: M.S. in Chemical Engineering
+      institution: University of California, Los Angeles (UCLA)
+      year: 2022 – 2024
     - title: B.S. in Chemical Engineering
       institution: Hebei University of Technology
       year: 2018 – 2022
 
-- title: Research Experience
+- title: Experience
   type: time_table
   contents:
-    - title: End-to-End ML Systems — Model Development & Production Pipelines
-      institution: University of California, Los Angeles
-      year: Jan 2024 – Present
+    - title: Member of Technical Staff
+      institution: Medra, San Francisco, CA
+      year: Jan 2027 – Incoming
       description:
-        - Designed and deployed end-to-end ML pipelines—spanning data cleaning, feature engineering, model training, evaluation, and iterative redeployment—enabling systematic model improvement analogous to A/B-driven production update cycles.
-        - Built graph neural network (GNN) and transformer-based models trained on large structured datasets to predict complex system properties, optimizing for predictive performance and inference efficiency.
-        - Developed ML interatomic potentials as high-fidelity surrogates for physics-based simulations—production-grade models with careful attention to memory efficiency, numerical stability, and OOD generalization.
-        - Engineered physics-informed features and uncertainty quantification methods to improve model robustness and interpretability.
+        - Joining January 2027.
 
-    - title: ChatDFT — LLM-Powered Agentic Simulation Platform
-      institution: University of California, Los Angeles
-      year: Sep 2023 – Present
+    - title: Applied Scientist Intern
+      institution: SES AI
+      year: Jun 2026 – Sep 2026
       description:
-        - Architected an AI agent system integrating LLMs with retrieval-augmented generation (RAG), intent extraction, and HPC job scheduling to fully automate quantum chemistry simulation workflows—achieving >70% reduction in setup-to-results time.
-        - Shipped production-grade agentic pipelines (Python, REST APIs, cloud infrastructure) with structured evaluation loops, enabling continuous model performance monitoring and iterative improvement.
-        - Applied SFT and RLHF to fine-tune domain-specific LLMs for molecular modeling and data interpretation tasks.
+        - Post-training and evaluation of chemistry vision-language models, multi-scale electrolyte and cell simulation, and co-scientist agents that plan and run jobs.
 
-    - title: Structure–Activity Relationships & Data-Driven Molecular Design
+    - title: Graduate Student Researcher
       institution: University of California, Los Angeles
-      year: Sep 2022 – Present
+      year: Sep 2022 – Dec 2026
       description:
-        - Applied data-driven ML methods to analyze structure–reactivity relationships across broad chemical libraries, systematically identifying key descriptors governing target performance.
-        - Designed generative model workflows for molecular property optimization, combining diffusion-based and graph-based approaches to explore chemical space.
-        - Performed transition-state searches and microkinetic modeling, integrating simulation outputs with statistical analysis pipelines for reproducible scientific reporting.
+        - "Advisor: Prof. Philippe Sautet. Grand canonical DFT, AIMD and chemical bonding analysis of Cu and Ag electrochemical interfaces, with experiments from collaborating groups."
 
-- title: Industry Experience
-  type: time_table
-  contents:
-    - title: Algorithm Researcher — ML Infrastructure & Production Deployment
+    - title: Algorithm Researcher Intern
       institution: DP Technology
       year: Jun 2022 – Sep 2022
       description:
-        - Built and shipped production ML pipelines integrating neural network potentials with molecular dynamics engines (Python, C++), deployed on cloud HPC infrastructure for high-throughput automated screening.
-        - Developed robust, reusable software tools adopted by 200+ researchers across academia and industry.
+        - ML pipelines for neural network potentials and developer-community work in the DeePMD ecosystem.
 
-- title: Technical Skills
-  type: list
-  contents:
-    - "<u>ML Frameworks:</u> PyTorch, scikit-learn, HuggingFace Transformers"
-    - "<u>Model Architectures:</u> Graph Neural Networks (GNN), Transformer, Diffusion Models, Generative Models, ML Interatomic Potentials"
-    - "<u>LLM & Agents:</u> RAG, SFT, RLHF, Agentic Pipelines, Prompt Engineering, LangChain"
-    - "<u>MLOps & Engineering:</u> End-to-End ML Pipelines, A/B Testing, REST APIs, Cloud HPC, Python, C++"
-    - "<u>Scientific Computing:</u> DFT, Molecular Dynamics, Microkinetic Modeling, Uncertainty Quantification"
+    - title: Undergraduate Researcher
+      institution: Hebei University of Technology
+      year: Sep 2018 – Jun 2022
+      description:
+        - "Advisor: Prof. Jingde Li. Multi-scale simulation and machine learning for catalysis; three first-author publications."
 
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - Lambda Research Grant Program ($2,000 in cloud compute credits)
+        - Six months of upgraded Google Antigravity access for scientific research
     - year: 2025
       items:
         - Dissertation Year Award, UCLA
