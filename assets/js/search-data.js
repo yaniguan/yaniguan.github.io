@@ -134,6 +134,9 @@ ninja.data = [{
           section: "News",},{id: "news-accepted-into-lambda-s-research-grant-program-2-000-in-cloud-compute-credits",
           title: 'Accepted into Lambda’s Research Grant Program ($2,000 in cloud compute credits).',
           description: "",
+          section: "News",},{id: "news-selected-for-anthropic-s-ai-for-science-program-up-to-10-000-in-api-credits",
+          title: 'Selected for Anthropic’s AI for Science program (up to $10,000 in API credits)....',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
